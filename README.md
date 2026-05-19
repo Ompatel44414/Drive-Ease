@@ -61,4 +61,5 @@ RAZORPAY_KEY_SECRET=
 
 ## 🎯 Author
 
-Ved Lathiya 🚀
+Om Anaghan
+
